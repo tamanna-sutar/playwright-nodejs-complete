@@ -1,0 +1,9 @@
+300 - Multiple Choices
+301 - Moved Perman­ently
+302 - Found
+303 - See Other 1.1
+304 - Not Modified
+305 - Use Proxy 1.1
+306 - Switch Proxy unused
+307 - Temporary Redirect 1.1
+308 - Permanent Redirect 7538

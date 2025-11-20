@@ -1,0 +1,32 @@
+400 - Bad Request
+401 - Unauth­orized
+402 - Payment Required res(Reserved for future use)
+403 - Forbidden
+404 - Not Found
+405 - Method Not Allowed
+406 - Not Acceptable
+407 - Proxy Authen­tic­ation Required
+408 - Request Timeout
+409 - Conflict
+410 - Gone
+411 - Length Required
+412 - Precon­dition Failed
+413 - Request Entity Too Large
+414 - Reques­t-URI Too Long
+415 - Unsupp­orted Media Type
+416 - Requested Range Not Satisf­iable
+417 - Expect­ation Failed
+418 - I'm a teapot 2324
+422 - Unproc­essable Entity WebDAV 4918
+423 - Locked WebDAV 4918
+424 - Failed Dependency WebDAV 4918
+425 - Unordered Collection 3648
+426 - Upgrade Required 2817
+428 - Precon­dition Required draft
+429 - Too Many Requests draft
+431 - Request Header Fields Too Large draft
+444 - No Response nginx
+449 - Retry With MS
+450 - Blocked By Windows Parental Controls MS
+451 - Unavai­lable For Legal Reasons draft
+499 - Client Closed Request nginx

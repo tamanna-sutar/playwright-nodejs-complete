@@ -1,0 +1,5 @@
+100 - Continue
+101 - Switching Protocols
+102 - Processing WebDAV
+103 - Checkpoint draft POST PUT
+122 - Reques­t-URI too long IE7

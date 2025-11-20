@@ -1,0 +1,14 @@
+500 - Internal Server Error
+501 - Not Implem­ented
+502 - Bad Gateway
+503 - Service Unavai­lable
+504 - Gateway Timeout
+505 - HTTP Version Not Supported
+506 - Variant Also Negotiates 2295
+507 - Insuff­icient Storage WebDAV 4918
+508 - Loop Detected WebDAV 5842
+509 - Bandwidth Limit Exceeded nostd
+510 - Not Extended 2774
+511 - Network Authen­tic­ation Required draft
+598 - Network read timeout error nostd
+599 - Network connect timeout error nostd
